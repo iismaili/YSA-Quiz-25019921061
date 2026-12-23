@@ -1,0 +1,63 @@
+=================================================================
+AŞAMA 1 – VERİ SETİNİN HAZIRLANMASI
+=================================================================
+Eğitim görüntüleri boyutu (x_train): (60000, 28, 28)
+Eğitim etiketleri boyutu  (y_train): (60000,)
+Test görüntüleri boyutu   (x_test) : (10000, 28, 28)
+Test etiketleri boyutu    (y_test) : (10000,)
+Normalizasyon öncesi piksel aralığı: [0, 255]
+5 örnek eğitim görüntüsü kaydedildi: ornek_goruntuler.png
+Normalizasyon sonrası piksel aralığı: [0.0, 1.0]
+
+=================================================================
+AŞAMA 2 – YAPAY SİNİR AĞI MODELİNİN OLUŞTURULMASI
+=================================================================
+Model: "MNIST_YSA_Modeli"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ duzlestirme_katmani (Flatten)   │ (None, 784)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ gizli_katman_1 (Dense)          │ (None, 128)            │       100,480 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ gizli_katman_2 (Dense)          │ (None, 64)             │         8,256 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ cikis_katmani (Dense)           │ (None, 10)             │           650 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 109,386 (427.29 KB)
+ Trainable params: 109,386 (427.29 KB)
+ Non-trainable params: 0 (0.00 B)
+
+=================================================================
+AŞAMA 3 – MODELİN EĞİTİLMESİ
+=================================================================
+Optimizer      : Adam
+Loss Function  : sparse_categorical_crossentropy
+Metrics        : ['accuracy']
+Epochs         : 5
+Batch Size     : 64
+
+
+Epoch Bazlı Eğitim Sonuçları:
+  Epoch 1/5 -> Loss: 0.2750 | Accuracy: 0.9208 (%92.08)
+  Epoch 2/5 -> Loss: 0.1155 | Accuracy: 0.9649 (%96.49)
+  Epoch 3/5 -> Loss: 0.0797 | Accuracy: 0.9760 (%97.60)
+  Epoch 4/5 -> Loss: 0.0596 | Accuracy: 0.9819 (%98.19)
+  Epoch 5/5 -> Loss: 0.0447 | Accuracy: 0.9869 (%98.69)
+
+=================================================================
+AŞAMA 4 – MODELİN TEST EDİLMESİ VE GÖRSELLEŞTİRİLMESİ
+=================================================================
+Test Kaybı (Test Loss)        : 0.0833
+Test Doğruluğu (Test Accuracy): 0.9757 (%97.57)
+Eğitim grafikleri kaydedildi  : egitim_grafikleri.png
+Test tahmin grafiği kaydedildi: test_tahminleri.png
+
+Test Veri Setinden 5 Görüntü İçin Tahmin Sonuçları:
+Test İndeksi   Gerçek Etiket   Tahmin     Güven (%)    Durum
+--------------------------------------------------------------
+0              7               7          %99.95       Doğru
+1              2               2          %99.98       Doğru
+2              1               1          %99.85       Doğru
+3              0               0          %100.00      Doğru
+4              4               4          %99.95       Doğru

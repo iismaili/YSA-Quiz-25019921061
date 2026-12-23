@@ -1,0 +1,9 @@
+MNIST Test Veri Seti - 5 Örnek Tahmin Sonucu
+=======================================================
+Test İndeksi   Gerçek Etiket   Tahmin     Güven (%)    Durum
+-------------------------------------------------------
+0              7               7          %99.95       Doğru
+1              2               2          %99.98       Doğru
+2              1               1          %99.85       Doğru
+3              0               0          %100.00      Doğru
+4              4               4          %99.95       Doğru

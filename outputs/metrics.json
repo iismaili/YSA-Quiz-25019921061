@@ -1,0 +1,71 @@
+{
+  "train_shape": [
+    60000,
+    28,
+    28
+  ],
+  "test_shape": [
+    10000,
+    28,
+    28
+  ],
+  "epochs": 5,
+  "batch_size": 64,
+  "total_params": 109386,
+  "history": {
+    "accuracy": [
+      0.920817,
+      0.9649,
+      0.976033,
+      0.981883,
+      0.98685
+    ],
+    "loss": [
+      0.275008,
+      0.115538,
+      0.079702,
+      0.059588,
+      0.044748
+    ]
+  },
+  "test_loss": 0.083259,
+  "test_accuracy": 0.9757,
+  "test_accuracy_percent": 97.57,
+  "predictions": [
+    {
+      "test_indeksi": 0,
+      "gercek_etiket": 7,
+      "tahmin_edilen": 7,
+      "guven_orani_yuzde": 99.95,
+      "dogru_mu": true
+    },
+    {
+      "test_indeksi": 1,
+      "gercek_etiket": 2,
+      "tahmin_edilen": 2,
+      "guven_orani_yuzde": 99.98,
+      "dogru_mu": true
+    },
+    {
+      "test_indeksi": 2,
+      "gercek_etiket": 1,
+      "tahmin_edilen": 1,
+      "guven_orani_yuzde": 99.85,
+      "dogru_mu": true
+    },
+    {
+      "test_indeksi": 3,
+      "gercek_etiket": 0,
+      "tahmin_edilen": 0,
+      "guven_orani_yuzde": 100.0,
+      "dogru_mu": true
+    },
+    {
+      "test_indeksi": 4,
+      "gercek_etiket": 4,
+      "tahmin_edilen": 4,
+      "guven_orani_yuzde": 99.95,
+      "dogru_mu": true
+    }
+  ]
+}
