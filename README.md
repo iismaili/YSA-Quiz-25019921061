@@ -1,5 +1,12 @@
 # MNIST El Yazısı Rakam Tanıma – Yapay Sinir Ağı (YSA)
 
+## Öğrenci Bilgileri
+
+- **Ad Soyad:** İsmail Şaban Yıldırım
+- **Öğrenci Numarası:** 25019921061
+
+---
+
 ## Projenin Adı ve Amacı
 
 **Proje Adı:** MNIST El Yazısı Rakam Tanıma (Yapay Sinir Ağı Uygulaması)
